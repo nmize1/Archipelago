@@ -151,6 +151,37 @@ LOCATION_NAME_TO_ID = {
     "(LVL 1) Shop Check 5": 122411,
     "(LVL 1) Shop Check 6": 122412,
 
+    # Level 1 Breakables
+    "(LVL 1) CRATE - Behind Blue House 1": 1,
+    "(LVL 1) CRATE - Behind Blue House 2": 2,
+    "(LVL 1) CRATE - Flander's Backyard 2": 3,
+    "(LVL 1) CRATE - Flander's Backyard 1": 4,
+    "(LVL 1) CRATE - Wiggum's Backyard 2": 5,
+    "(LVL 1) CRATE - Wiggum's Backyard 1": 6,
+    "(LVL 1) CRATE - Top of Kwik-E-Mart": 7,
+    "(LVL 1) VENDING MACHINE - In Front of Springfield Gasoline": 8,
+    "(LVL 1) VENDING MACHINE - In Front of Kwik-E-Mart": 9,
+    "(LVL 1) VENDING MACHINE - Near Krusty Burger by Fire Truck": 10,
+    "(LVL 1) CRATE - Krusty Burger Parking Lot": 11,
+    "(LVL 1) CRATE - Church Parking Lot": 12,
+    "(LVL 1) CRATE - Elementary School Backyard Near Steps": 13,
+    "(LVL 1) CRATE - On Top of the School 1": 14,
+    "(LVL 1) CRATE - On Top of the School 2": 15,
+    "(LVL 1) CRATE - Right Side of Bridge ": 16,
+    "(LVL 1) VENDING MACHINE - Near Grocery Store": 17,
+    "(LVL 1) CRATE - In Front of Garage Doors Near the Gas Station": 18,
+    "(LVL 1) CRATE - In Front of Garage Doors in the Gas Station": 19,
+    "(LVL 1) CRATE - In Front of Burns Mansion 1": 20,
+    "(LVL 1) CRATE - In Front of Burns Mansion 2": 21,
+    "(LVL 1) VENDING MACHINE - Next to Phone Booth": 22,
+    "(LVL 1) VENDING MACHINE - Side of Homer's Workstation": 23,
+    "(LVL 1) CRATE - Behind Cletus's House": 24,
+    "(LVL 1) VENDING MACHINE - In Front of Garage Doors in Gas Station": 25,
+    "(LVL 1) VENDING MACHINE - Krusty's Burger Parking Lot": 26,
+    "(LVL 1) CRATE - Krusty's Burger Parking Lot 1": 27,
+    "(LVL 1) CRATE - Krusty's Burger Parking Lot 2": 28,
+    "(LVL 1) CRATE - White Square Next to Vending Machine": 29,
+
     # Level 2 Missions
     "(L2M1) Detention Deficit Disorder": 122300,
     "(L2M2) Weapons of Mass Delinquency": 122301,
@@ -280,6 +311,33 @@ LOCATION_NAME_TO_ID = {
     "(LVL 2) Shop Check 5": 122455,
     "(LVL 2) Shop Check 6": 122456,
 
+    # Level 2 Breakables
+    "(LVL 2) VENDING MACHINE - Hosptial Entrance": 30,
+    "(LVL 2) CRATE - Inside the Gazebo": 31,
+    "(LVL 2) CRATE - In Front of the County Court House": 32,
+    "(LVL 2) CRATE - Springfield Town Hall Stairs Stadium Side": 33,
+    "(LVL 2) CRATE - Springfield Town Hall Stairs Statue Side": 34,
+    "(LVL 2) CRATE - Hospital Front Yard 1": 35,
+    "(LVL 2) CRATE - Hospital Front Yard 2": 36,
+    "(LVL 2) VENDING MACHINE - Krusty Burger Parking Lot": 37,
+    "(LVL 2) CRATE - Construction Site Top": 38,
+    "(LVL 2) CRATE - Legitimate Businessman's Social Club": 39,
+    "(LVL 2) CRATE - On Top of King Toot's Music Store": 40,
+    "(LVL 2) CRATE - Legitimate Businessman's Social Club Roof": 41,
+    "(LVL 2) CRATE - Glen's Grocery Roof": 42,
+    "(LVL 2) CRATE - Top of the Stationary Train": 43,
+    "(LVL 2) VENDING MACHINE - Between Stationary Train and Phone Booth": 44,
+    "(LVL 2) VENDING MACHINE - In Front of the Try-N-Save": 45,
+    "(LVL 2) CRATE - Near the Nuclear Missile": 46,
+    "(LVL 2) CRATE - Top of the Monorail Station 1": 47,
+    "(LVL 2) CRATE - Top of the Monorail Station 2": 48,
+    "(LVL 2) VENDING MACHINE - Sit-N-Rotate": 49,
+    "(LVL 2) VENDING MACHINE - Near the Monorail Station Entrance": 50,
+    "(LVL 2) VENDING MACHINE - Near Krusty Burger": 51,
+    "(LVL 2) VENDING MACHINE - Bank's Parking Lot": 52,
+    "(LVL 2) VENDING MACHINE - Stadium Entrance 1": 53,
+    "(LVL 2) VENDING MACHINE - Stadium Entrance 2": 54,
+
     # Level 3 Missions
     "(L3M1) Nerd Race Queen": 122311,
     "(L3M2) Clueless": 122312,
@@ -405,6 +463,33 @@ LOCATION_NAME_TO_ID = {
     "(LVL 3) Shop Check 4": 122460,
     "(LVL 3) Shop Check 5": 122461,
     "(LVL 3) Shop Check 6": 122462,
+
+    # Level 3 Breakables
+    "(LVL 3) VENDING MACHINE - In Front of Wall E.Weasel's": 55,
+    "(LVL 3) VENDING MACHINE - Next to Noiseland Arcade": 56,
+    "(LVL 3) VENDING MACHINE - Krusty Burger": 57,
+    "(LVL 3) CRATE - Top of the Book Store Next to the Android's Dungeon": 58,
+    "(LVL 3) VENDING MACHINE - By Gas Station Garage Doors": 59,
+    "(LVL 3) VENDING MACHINE - Next to Krusty Burger": 60,
+    "(LVL 3) CRATE - Near Beached Boat 1": 61,
+    "(LVL 3) CRATE - Near Beached Boat 2": 62,
+    "(LVL 3) CRATE - On C-Spanker 1": 63,
+    "(LVL 3) CRATE - Near Gil": 64,
+    "(LVL 3) CRATE - On the C-Spanker 2": 65,
+    "(LVL 3) VENDING MACHINE - Front Entrance of KrustyLu Studios": 66,
+    "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 1": 67,
+    "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 2": 68,
+    "(LVL 3) CRATE - Behind KrustyLu Studio Set": 69,
+    "(LVL 3) CRATE - KrustyLu Studio Set 3": 70,
+    "(LVL 3) CRATE - KrustyLu Studio Set 4": 71,
+    "(LVL 3) CRATE - KrustyLu Studio Set 5": 72,
+    "(LVL 3) CRATE - KrustyLu Studio Set 6": 73,
+    "(LVL 3) CRATE - Smartline News Studio": 74,
+    "(LVL 3) CRATE - Springfield News Studio": 75,
+    "(LVL 3) CRATE - Observatory": 76,
+    "(LVL 3) CRATE - Kamp Krusty": 77,
+    "(LVL 3) VENDING MACHINE - Motel Entrance": 78,
+    "(LVL 3) CRATE - Dam Exit": 79,
 
     # Level 4 Missions
     "(L4M1) For a Few Donuts More": 122322,
@@ -534,6 +619,34 @@ LOCATION_NAME_TO_ID = {
     "(LVL 4) Shop Check 5": 122547,
     "(LVL 4) Shop Check 6": 122548,
 
+    # Level 4 Breakables
+    "(LVL 4) CRATE - Behind Blue House 1": 80,
+    "(LVL 4) CRATE - Behind Blue House 2": 81,
+    "(LVL 4) CRATE - Flander's Backyard 1": 82,
+    "(LVL 4) CRATE - Flander's Backyard 2": 83,
+    "(LVL 4) CRATE - Wiggum's Backyard 1": 84,
+    "(LVL 4) CRATE - Wiggum's Backyard 2": 85,
+    "(LVL 4) VENDING MACHINE - Side of the Gas Station": 86,
+    "(LVL 4) VENDING MACHINE - Front of Kwik-E-Mart": 87,
+    "(LVL 4) VENDING MACHINE - Behind Krusty Burger near Fire Truck": 88,
+    "(LVL 4) CRATE - Top of the Gas Station": 89,
+    "(LVL 4) CRATE - Krusty Burger Parking Lot": 90,
+    "(LVL 4) CRATE - Church Parking Lot": 91,
+    "(LVL 4) CRATE - Back Steps of the School": 92,
+    "(LVL 4) CRATE - Top of the School 1": 93,
+    "(LVL 4) CRATE - Top of the School 2": 94,
+    "(LVL 4) CRATE - Near Bridge": 95,
+    "(LVL 4) CRATE - Front of the Grocery Store": 96,
+    "(LVL 4) CRATE - Rocket Car": 97,
+    "(LVL 4) CRATE - Garage Near Gas Station Jump": 98,
+    "(LVL 4) CRATE - Mansion's Roof near Mayor Billboard": 99,
+    "(LVL 4) CRATE - Exit of Burns Mansion": 100,
+    "(LVL 4) VENDING MACHINE - Next to Nuclear Plant Phone Booth": 101,
+    "(LVL 4) VENDING MACHINE - Near Homer's Workstation": 102,
+    "(LVL 4) CRATE - Krusty Burger Parking Lot Near Bridge 1": 103,
+    "(LVL 4) CRATE - Krusty Burger Parking Lot Near Bridge 2": 104,
+    "(LVL 4) VENDING MACHINE - Front of the Gas Station": 105,
+
     # Level 5 Missions
     "(L5M1) Incriminating Caffeine": 122333,
     "(L5M2) ...and Baby Makes 8": 122334,
@@ -656,6 +769,32 @@ LOCATION_NAME_TO_ID = {
     "(LVL 5) Shop Check 4": 122584,
     "(LVL 5) Shop Check 5": 122585,
     "(LVL 5) Shop Check 6": 122586,
+
+    # Level 5 Breakables
+    "(LVL 5) CRATE - Top of Monorail 1": 106,
+    "(LVL 5) CRATE - Top of Monorail 2": 107,
+    "(LVL 5) VENDING MACHINE - Sit-N-Rotate Room": 108,
+    "(LVL 5) VENDING MACHINE - Front Entrance of the Monorail": 109,
+    "(LVL 5) VENDING MACHINE - Krusty Burger Entrance": 110,
+    "(LVL 5) VENDING MACHINE - Bank Parking Lot": 111,
+    "(LVL 5) VENDING MACHINE - Front of the Stadium 1": 112,
+    "(LVL 5) VENDING MACHINE - Front of the Stadium 2": 113,
+    "(LVL 5) CRATE - In Front of the County Court House": 114,
+    "(LVL 5) CRATE - Springfield Town Hall Stairs Stadium Side": 115,
+    "(LVL 5) CRATE - Springfield Town Hall Stairs Statue Side": 116,
+    "(LVL 5) CRATE - Hospital Front Yard 1": 117,
+    "(LVL 5) CRATE - Hospital Front Yard 2": 118,
+    "(LVL 5) VENDING MACHINE - Hospital Entrance": 119,
+    "(LVL 5) VENDING MACHINE - Krusty Burger Parking Lot": 120,
+    "(LVL 5) CRATE - Construction Site Top": 121,
+    "(LVL 5) CRATE - Legitimate Businessman's Social Club": 122,
+    "(LVL 5) CRATE - On Top of King Toot's Music Store": 123,
+    "(LVL 2) CRATE - Legitimate Businessman's Social Club Roof": 124,
+    "(LVL 5) CRATE - Glen's Grocery Roof": 125,
+    "(LVL 5) CRATE - Top of the Stationary Train": 126,
+    "(LVL 5) VENDING MACHINE - Between Stationary Train and Truckasaurus Sign": 127,
+    "(LVL 5) VENDING MACHINE - Try-N-Save": 128,
+    "(LVL 5) CRATE - Near the Nuclear Bomb": 129,
 
     # Level 6 Missions
     "(L6M1) Going to the Lu'": 122344,
@@ -785,6 +924,34 @@ LOCATION_NAME_TO_ID = {
     "(LVL 6) Shop Check 5": 122629,
     "(LVL 6) Shop Check 6": 122630,
 
+    # Level 6 Breakables
+    "(LVL 6) CRATE - Top of the Book Store Next to the Android's Dungeon": 130,
+    "(LVL 6) VENDING MACHINE - In Front of Wall E.Weasel's": 131,
+    "(LVL 6) VENDING MACHINE - Next to Noiseland Arcade": 132,
+    "(LVL 6) VENDING MACHINE - Krusty Burger": 133,
+    "(LVL 6) VENDING MACHINE - By Gas Station Garage Doors": 134,
+    "(LVL 6) VENDING MACHINE - Back of Mr. Burns Casino": 135,
+    "(LVL 6) VENDING MACHINE - Front of Mr. Burns Casino": 136,
+    "(LVL 6) CRATE - Near Beached Boat 1": 137,
+    "(LVL 6) CRATE - Near Beached Boat 2": 138,
+    "(LVL 6) CRATE - On C-Spanker 1": 139,
+    "(LVL 6) CRATE - Near Gil": 140,
+    "(LVL 6) CRATE - On C-Spanker 2": 141,
+    "(LVL 6) VENDING MACHINE - Front Entrance of KrustyLu Studios": 142,
+    "(LVL 6) VENDING MACHINE - KrustyLu Studio Set 1": 143,
+    "(LVL 6) VENDING MACHINE - KrustyLu Studio Set 2": 144,
+    "(LVL 6) CRATE - Behind KrustyLu Studio Set": 145,
+    "(LVL 6) CRATE - KrustyLu Studio Set 3": 146,
+    "(LVL 6) CRATE - KrustyLu Studio Set 4": 147,
+    "(LVL 6) CRATE - KrustyLu Studio Set 5": 148,
+    "(LVL 6) CRATE - KrustyLu Studio Set 6": 149,
+    "(LVL 6) CRATE - Smartline News Studio": 150,
+    "(LVL 6) CRATE - Springfield News Studio": 151,
+    "(LVL 6) CRATE - Observatory": 152,
+    "(LVL 6) CRATE - Krusty Kamp": 153,
+    "(LVL 6) VENDING MACHINE - Motel Entrance": 154,
+    "(LVL 6) CRATE - Dam Exit": 155,
+
     # Level 7 Missions
     "(L7M1) Rigor Motors": 122355,
     "(L7M2) Long Black Probes": 122356,
@@ -906,6 +1073,37 @@ LOCATION_NAME_TO_ID = {
     "(LVL 7) Shop Check 4": 122676,
     "(LVL 7) Shop Check 5": 122677,
     "(LVL 7) Shop Check 6": 122678,
+
+    # Level 7 Breakables
+    "(LVL 7) CRATE -  Behind Blue House 1": 155,
+    "(LVL 7) CRATE -  Behind Blue House 2": 156,
+    "(LVL 7) CRATE - Flander's Backyard 1": 157,
+    "(LVL 7) CRATE - Flander's Backyard 2": 158,
+    "(LVL 7) CRATE - Ralph's Backyard 1": 159,
+    "(LVL 7) CRATE - Ralph's Backyard 2": 160,
+    "(LVL 7) VENDING MACHINE - In Front of Springfield Gasoline": 161,
+    "(LVL 7) VENDING MACHINE - In Front of Spook-E-Mart": 162,
+    "(LVL 7) VENDING MACHINE - Behind Krusty Burger near Fire Truck": 163,
+    "(LVL 7) CRATE - Top of the Gas Station 1": 164,
+    "(LVL 7) CRATE - Top of the Gas Station 2": 165,
+    "(LVL 7) CRATE - Top of the Gas Station 3": 166,
+    "(LVL 7) CRATE - Krusty Burger Parking Lot": 167,
+    "(LVL 7) CRATE - Church parking lot": 168,
+    "(LVL 7) VENDING MACHINE - Front of the Grocery Store": 169,
+    "(LVL 7) CRATE - Top of School 1": 170,
+    "(LVL 7) CRATE - Top of School 2": 171,
+    "(LVL 7) CRATE - Top of School 3": 172,
+    "(LVL 7) CRATE - Broken Bridge Near 636 Sign": 173,
+    "(LVL 7) CRATE - Krusty Burger Parking Lot Next to Bridge 1": 174,
+    "(LVL 7) VENDING MACHINE - Gas Station Near Garage Doors": 175,
+    "(LVL 7) VENDING MACHINE - Krusty Burger Parking Lot Next to Bridge 2": 176,
+    "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 1": 177,
+    "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 2": 178,
+    "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 3": 179,
+    "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 4": 180,
+    "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 5": 181,
+    "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 6": 182
+
 }
 LOCATION_ID_TO_NAME = {v: k for k, v in LOCATION_NAME_TO_ID.items()}
 
@@ -974,6 +1172,9 @@ def create_regular_locations(world: SimpsonsHitNRunWorld):
     level_shop_regions = [world.get_region("Level 1 Shops"), world.get_region("Level 2 Shops"), world.get_region("Level 3 Shops"),
                           world.get_region("Level 4 Shops"), world.get_region("Level 5 Shops"), world.get_region("Level 6 Shops"), world.get_region("Level 7 Shops")]
 
+    level_breakable_regions = [world.get_region("Level 1 Breakables"), world.get_region("Level 2 Breakables"), world.get_region("Level 3 Breakables"),
+                               world.get_region("Level 4 Breakables"), world.get_region("Level 5 Breakables"), world.get_region("Level 6 Breakables"), world.get_region("Level 7 Breakables")]
+
     for i in range(7):
         level_num = i + 1
 
@@ -1031,6 +1232,13 @@ def create_regular_locations(world: SimpsonsHitNRunWorld):
         ]
 
         level_shop_regions[i].add_locations(get_location_names_with_ids(lvl_shop_locs), SimpsonsHitNRunLocation)
+
+        lvl_breakable_locs = [
+            name for name in LOCATION_NAME_TO_ID
+            if re.match(rf"^\(LVL {level_num}\) (?:CRATE|VENDING MACHINE) - .+", name)
+        ]
+
+        level_breakable_regions[i].add_locations(get_location_names_with_ids(lvl_breakable_locs), SimpsonsHitNRunLocation)
 
 
 def create_events(world: SimpsonsHitNRunWorld) -> None:

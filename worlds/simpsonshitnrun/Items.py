@@ -119,11 +119,11 @@ ITEM_DEFS = {
     "Marge Progressive Jump": ItemDef(121868, ItemClassification.progression, always_exists=False),
     "Apu Progressive Jump": ItemDef(121869, ItemClassification.progression, always_exists=False),
 
-    "Homer E-Brake": ItemDef(121870, ItemClassification.progression, always_exists=False),
-    "Bart E-Brake": ItemDef(121871, ItemClassification.progression, always_exists=False),
-    "Lisa E-Brake": ItemDef(121872, ItemClassification.progression, always_exists=False),
-    "Marge E-Brake": ItemDef(121873, ItemClassification.progression, always_exists=False),
-    "Apu E-Brake": ItemDef(121874, ItemClassification.progression, always_exists=False),
+    "Homer E-Brake": ItemDef(121870, ItemClassification.useful, always_exists=False),
+    "Bart E-Brake": ItemDef(121871, ItemClassification.useful, always_exists=False),
+    "Lisa E-Brake": ItemDef(121872, ItemClassification.useful, always_exists=False),
+    "Marge E-Brake": ItemDef(121873, ItemClassification.useful, always_exists=False),
+    "Apu E-Brake": ItemDef(121874, ItemClassification.useful, always_exists=False),
 
     "Wrench": ItemDef(121875, ItemClassification.filler),
     "Hit N Run Reset": ItemDef(121876, ItemClassification.filler),

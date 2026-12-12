@@ -22,6 +22,7 @@ def create_all_regions(world: SimpsonsHitNRunWorld) -> None:
                     Region(f"Level {i + 1} Wasps", world.player, world.multiworld),
                     Region(f"Level {i + 1} Cards", world.player, world.multiworld),
                     Region(f"Level {i + 1} Gags", world.player, world.multiworld),
+                    Region(f"Level {i + 1} Breakables", world.player, world.multiworld),
                     Region(f"Level {i + 1} Shops", world.player, world.multiworld)]
 
     world.multiworld.regions += regions
@@ -65,6 +66,11 @@ def connect_regions(world: SimpsonsHitNRunWorld) -> None:
                           world.get_region("Level 4 Shops"), world.get_region("Level 5 Shops"),
                           world.get_region("Level 6 Shops"), world.get_region("Level 7 Shops")]
 
+    level_breakable_regions = [world.get_region("Level 1 Breakables"), world.get_region("Level 2 Breakables"),
+                          world.get_region("Level 3 Breakables"),
+                          world.get_region("Level 4 Breakables"), world.get_region("Level 5 Breakables"),
+                          world.get_region("Level 6 Breakables"), world.get_region("Level 7 Breakables")]
+
     for i in range(7):
         level_num = i + 1
         character = characters[i]
@@ -95,3 +101,5 @@ def connect_regions(world: SimpsonsHitNRunWorld) -> None:
                                                                                                                             state.has("Progressive Level", world.player, num))
 
         level_regions[i].connect(level_shop_regions[i], f"Level {level_num} to Shops", lambda state, num=level_num: state.has("Progressive Wallet Upgrade", world.player, num))
+
+        level_regions[i].connect(level_breakable_regions[i], f"Level {level_num} to Breakables")

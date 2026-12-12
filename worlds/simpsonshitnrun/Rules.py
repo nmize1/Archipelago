@@ -669,8 +669,6 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
 
     # L2
     set_rule_if_location_exists(world, "(LVL 2) CARD - Jebediah Statue", lambda state: state.has("Bart Progressive Jump", world.player))
-    set_rule_if_location_exists(world, "(LVL 2) CARD - Jebediah Statue", lambda state: state.has("Bart Progressive Jump", world.player) or \
-                                                                                                     state.has_any(get_cars_by_height("Audi TT", 1, False, False), world.player))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Roof Across Monkey Building", lambda state: (state.has("Bart Progressive Jump", world.player) and \
                                                                                                                   state.has_any(get_cars_by_height("Audi TT", 1, False, False), world.player)) or \
                                                                                                                   state.has("Bert Progressive Jump", world.player, 2))
@@ -682,7 +680,8 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
                                                                                                state.has("Bart Progressive Jump", world.player, 2)))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Train Wagon", lambda state: state.has("Bart Progressive Jump", world.player, 2))
     set_rule_if_location_exists(world, "(LVL 2) CARD - DMV Light Pole", lambda state: state.has("Bart Progressive Jump", world.player, 2))
-    set_rule_if_location_exists(world, "(LVL 2) CARD - Fountain At Stadium", lambda state: state.has_all(("Bart Progressive Jump", "Itchy and Scratchy Movie Truck"), world.player) or \
+    set_rule_if_location_exists(world, "(LVL 2) CARD - Fountain At Stadium", lambda state: (state.has_any(get_cars_by_height("Canyonero", 1, False, False), world.player) and \
+                                                                                                         state.has("Bart Progressive Jump", world.player)) or \
                                                                                                          state.has("Bart Progressive Jump", world.player, 2))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Light Pole by Court House", lambda state: (state.has_any(get_cars_by_height("Audi TT", 1, False, False), world.player) and \
                                                                                                                 state.has("Bart Progressive Jump", world.player)) or \
@@ -801,7 +800,6 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
                                                                                                    state.has_any(["R/C Buggy", "ATV", "Hover Bike", "Witch Broom", "Coffin Car"], world.player))
     set_rule_if_location_exists(world, "(LVL 3) CARD - Kamp Krusty Weight Loss Center", lambda state: state.has("Lisa Progressive Jump", world.player))
     set_rule_if_location_exists(world, "(LVL 3) CARD - Boar's Head at Kamp Krusty", lambda state: state.has("Lisa Progressive Jump", world.player))
-    set_rule_if_location_exists(world, "(LVL 3) CARD - Dam", lambda state: state.has("Lisa Progressive Jump", world.player))
     set_rule_if_location_exists(world, "(LVL 3) CARD - Parking Spot Across From Android's Dungeon", lambda state: state.has("Lisa Progressive Jump", world.player) or \
                                                                                                                                 state.has_any(get_cars_by_height("Plow King", 0, False, False), world.player))
     set_rule_if_location_exists(world, "(LVL 3) CARD - Above Road Near Drain Pipe", lambda state: state.has("Lisa Progressive Jump", world.player, 2) or \
@@ -815,8 +813,9 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
     # L4
     set_rule_if_location_exists(world, "(LVL 4) CARD - Between Gas Station and Lard Lad's", lambda state: state.has("Marge Progressive Jump", world.player))
     set_rule_if_location_exists(world, "(LVL 4) CARD - Burns Mansion Secret", lambda state: state.has("Marge Progressive Jump", world.player))
-    set_rule_if_location_exists(world, "(LVL 4) CARD - Big Bridge", lambda state: (state.has("Marge Progressive Jump", world.player, 2)) or \
-                                                                                                 state.has_any(get_cars_by_height("SUV", 1, False, False), world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CARD - Big Bridge", lambda state: state.has("Marge Progressive Jump", world.player, 2) or \
+                                                                                                  (state.has_any(get_cars_by_height("SUV", 1, False, False), world.player) and \
+                                                                                                   state.has("Marge Progressive Jump", world.player)))
     set_rule_if_location_exists(world, "(LVL 4) CARD - Atop Tower Before Broken Bridge", lambda state: state.has("Marge Progressive Jump", world.player))
     set_rule_if_location_exists(world, "(LVL 4) CARD - Simpsons' Tree House", lambda state: state.has("Marge Progressive Jump", world.player) or \
                                                                                                    state.has_any(["R/C Buggy", "ATV", "Hover Bike", "Witch Broom", "Coffin Car"], world.player))
@@ -850,7 +849,8 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
                                                                                                    (state.has_any(get_cars_by_height("SUV", 1, False, False), world.player) and \
                                                                                                     state.has("Marge Progressive Jump", world.player)))
     set_rule_if_location_exists(world, "(LVL 4) CARD - Big Bridge 2", lambda state: state.has("Marge Progressive Jump", world.player, 2) or \
-                                                                                                  state.has_any(get_cars_by_height("SUV", 1, False, False), world.player))
+                                                                                                  (state.has_any(get_cars_by_height("SUV", 1, False, False), world.player) and \
+                                                                                                   state.has("Marge Progressive Jump", world.player)))
     set_rule_if_location_exists(world, "(LVL 4) CARD - Above Trailer Park", lambda state:  state.has("Marge Progressive Jump", world.player) or \
                                                                                                          state.has("Obliteratatron Big Wheel Truck", world.player))
     set_rule_if_location_exists(world, "(LVL 4) CARD - Above Street Near Barn", lambda state: (state.has_any(get_cars_by_height("SUV", 1, False, False), world.player) and \
@@ -935,9 +935,6 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
     set_rule_if_location_exists(world, "(LVL 5) CARD - Gazebo Between Museum & Court House", lambda state: state.has("Apu Progressive Jump", world.player))
     set_rule_if_location_exists(world, "(LVL 5) CARD - Hospital Sign", lambda state: state.has("Apu Progressive Jump", world.player) or \
                                                                                                    state.has("Obliteratatron Big Wheel Truck", world.player))
-    set_rule_if_location_exists(world, "(LVL 5) CARD - Police Station", lambda state: (state.has("Apu Progressive Jump", world.player) and \
-                                                                                                     state.has_any(medium_cars + large_cars, world.player)) or\
-                                                                                                     state.has("Apu Progressive Jump", world.player, 2))
     set_rule_if_location_exists(world, "(LVL 5) CARD - Tree Outside Police Station", lambda state: state.has("Apu Progressive Jump", world.player, 2) or \
                                                                                                          (state.has_any(get_cars_by_height("WWII Vehicle W\\ Rocket", 1, False, False), world.player) and \
                                                                                                           state.has("Apu Progressive Jump", world.player, 1)))
@@ -1076,7 +1073,124 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
     set_rule_if_location_exists(world, "(LVL 1) CARD - Top of Krusty Burger Near Kwik-E-Mart", lambda state: state.has("Homer Progressive Jump", world.player))
 
 
+    # Breakables
+    # L1
+    set_rule_if_location_exists(world, "(LVL 1) CRATE - Flander's Backyard 2", lambda state: state.has("Homer Attack", world.player) or state.has_any(small_cars, world.player))
+    set_rule_if_location_exists(world, "(LVL 1) CRATE - Flander's Backyard 1", lambda state: state.has("Homer Attack", world.player) or state.has_any(small_cars, world.player))
+    set_rule_if_location_exists(world, "(LVL 1) CRATE - Wiggum's Backyard 2", lambda state: state.has_all(("Homer Attack", "Homer Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 1) CRATE - Wiggum's Backyard 1", lambda state: state.has_all(("Homer Attack", "Homer Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 1) CRATE - Top of Kwik-E-Mart", lambda state: state.has_all(("Homer Attack", "Homer Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 1) CRATE - On Top of the School 1", lambda state: state.has_all(("Homer Attack", "Homer Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 1) CRATE - On Top of the School 2", lambda state: state.has_all(("Homer Attack", "Homer Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 1) CRATE - In Front of Burns Mansion 1", lambda state: state.has_all(("Homer Attack", "Homer Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 1) CRATE - In Front of Burns Mansion 2", lambda state: state.has_all(("Homer Attack", "Homer Progressive Jump"), world.player))
 
+    # L2
+    set_rule_if_location_exists(world, "(LVL 2) CRATE - Legitimate Businessman's Social Club", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 2) CRATE - On Top of King Toot's Music Store", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 2) CRATE - Legitimate Businessman's Social Club Roof", lambda state: state.has_all(("Bart Attack", "Bart Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 2) CRATE - Glen's Grocery Roof", lambda state: state.has_all(("Bart Attack", "Bart Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 2) CRATE - Top of the Stationary Train", lambda state: state.has_all(("Bart Attack", "Bart Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 2) VENDING MACHINE - Between Stationary Train and Truckasaurus Sign", lambda state: state.has_all(("Bart Attack", "Bart Progressive Jump"), world.player))
+    set_rule_if_location_exists(world, "(LVL 2) CRATE - Top of the Monorail Station 1", lambda state: state.has("Bart Attack", world.player) and \
+                                                                                                                    state.has("Bart Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 2) CRATE - Top of the Monorail Station 2", lambda state: state.has("Bart Attack", world.player) and \
+                                                                                                                    state.has("Bart Progressive Jump", world.player, 2))
+
+    # L3
+    set_rule_if_location_exists(world, "(LVL 3) CRATE - Top of the Book Store Next to the Android's Dungeon", lambda state: state.has("Lisa Attack", world.player) and \
+                                                                                                                                          state.has("Lisa Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 1", lambda state: state.has("Lisa Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 2", lambda state: state.has("Lisa Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 3", lambda state: state.has("Lisa Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 4", lambda state: state.has("Lisa Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 5", lambda state: state.has("Lisa Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) VENDING MACHINE - KrustyLu Studio Set 6", lambda state: state.has("Lisa Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) CRATE - Behind KrustyLu Studio Set", lambda state: state.has("Lisa Attack", world.player) and \
+                                                                                                                 state.has("Lisa Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 3) CRATE - Smartline News Studio", lambda state: state.has("Lisa Attack", world.player) and \
+                                                                                                            state.has("Lisa Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) CRATE - Observatory", lambda state: state.has("Lisa Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) CRATE - Kamp Krusty", lambda state: state.has("Lisa Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) CRATE - Springfield News Studio", lambda state: state.has("Lisa Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 3) CRATE - Dam Exit", lambda state: state.has("Lisa Attack", world.player))
+
+    # L4
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Flander's Backyard 1", lambda state: state.has("Marge Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Flander's Backyard 2", lambda state: state.has("Marge Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Wiggum's Backyard 1", lambda state: state.has("Marge Attack", world.player) and \
+                                                                                                          state.has("Marge Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Wiggum's Backyard 2", lambda state: state.has("Marge Attack", world.player) and \
+                                                                                                          state.has("Marge Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Top of the Gas Station", lambda state: state.has("Marge Attack", world.player) and \
+                                                                                                             state.has("Marge Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Top of the School 1", lambda state: state.has("Marge Attack", world.player) and \
+                                                                                                          state.has("Marge Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Top of the School 2", lambda state: state.has("Marge Attack", world.player) and \
+                                                                                                          state.has("Marge Progressive Jump", world.player))
+
+    # L5
+    set_rule_if_location_exists(world, "(LVL 5) CRATE - Top of Monorail 1", lambda state: state.has("Apu Attack", world.player) and \
+                                                                                                        state.has("Apu Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 5) CRATE - Top of Monorail 2", lambda state: state.has("Apu Attack", world.player) and \
+                                                                                                        state.has("Apu Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 5) CRATE - Legitimate Businessman's Social Club", lambda state: state.has("Apu Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 5) CRATE - On Top of King Toot's Music Store", lambda state: state.has("Apu Attack", world.player) and \
+                                                                                                                        state.has("Apu Progressive Jump", world.player) and \
+                                                                                                                        state.has_any(medium_cars, world.player))
+    set_rule_if_location_exists(world, "(LVL 5) CRATE - Glen's Grocery Roof", lambda state: state.has("Apu Attack", world.player) and \
+                                                                                                          state.has("Apu Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 5) CRATE - Top of the Stationary Train", lambda state: state.has("Apu Attack", world.player) and \
+                                                                                                                  state.has("Apu Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 5) VENDING MACHINE - Between Stationary Train and Truckasaurus Sign", lambda state: state.has("Apu Attack", world.player) and \
+                                                                                                                                               state.has("Apu Progressive Jump", world.player))
+
+    # L6
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - Top of the Book Store Next to the Android's Dungeon", lambda state: state.has("Bart Attack", world.player) and \
+                                                                                                                                          state.has("Bart Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) VENDING MACHINE - KrustyLu Studio Set 1", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) VENDING MACHINE - KrustyLu Studio Set 2", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - Behind KrustyLu Studio Set", lambda state: state.has("Bart Attack", world.player) and \
+                                                                                                                 state.has("Bart Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - KrustyLu Studio Set 3", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - KrustyLu Studio Set 4", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - KrustyLu Studio Set 5", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - KrustyLu Studio Set 6", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - Smartline News Studio", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - Springfield News Studio", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - Observatory", lambda state: state.has("Bart Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 6) CRATE - Dam Exit", lambda state: state.has("Bart Attack", world.player) and \
+                                                                                               state.has("Bart Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Flander's Backyard 1", lambda state: state.has("Homer Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Flander's Backyard 2", lambda state: state.has("Homer Attack", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Wiggum's Backyard 1", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                          state.has("Homer Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Wiggum's Backyard 2", lambda state: state.has("Marge Attack", world.player) and \
+                                                                                                          state.has("Marge Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Top of the Gas Station 1", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                               state.has("Homer Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Top of the Gas Station 2", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                               state.has("Homer Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Top of the Gas Station 3", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                               state.has("Homer Progressive Jump", world.player))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Top of the School 1", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                          state.has("Homer Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Top of the School 2", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                          state.has("Homer Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 4) CRATE - Top of the School 3", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                          state.has("Homer Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 1", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                                                     state.has("Homer Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 2", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                                                     state.has("Homer Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 3", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                                                     state.has("Homer Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 4", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                                                     state.has("Homer Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 5", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                                                     state.has("Homer Progressive Jump", world.player, 2))
+    set_rule_if_location_exists(world, "(LVL 7) VENDING MACHINE - Inside of the Power Plant Wreckage 6", lambda state: state.has("Homer Attack", world.player) and \
+                                                                                                                                     state.has("Homer Progressive Jump", world.player, 2))
 def set_completion_condition(world: SimpsonsHitNRunWorld) -> None:
     wasps = world.options.Wasp_Amount
     cards = world.options.Card_Amount
