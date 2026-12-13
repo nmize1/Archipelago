@@ -324,7 +324,7 @@ def create_all_items(world: SimpsonsHitNRunWorld) -> None:
     add_per_options("Frink-o-Matic Wasp Bumper", world.options.Shuffle_Bumpers, itempool, 1, 1 if world.options.Start_With_Bumpers else 0, False)
 
     if world.options.Shuffle_Levels:
-        start_level = world.random.randint(1,7)
+        start_level = world.random.randint(1,7) if world.options.Choose_Starting_Level.value == 0 else world.options.Choose_Starting_Level.value
         world.push_precollected(world.create_item(f"Level {start_level}"))
         for i in range(1, 8):
             if i != start_level:

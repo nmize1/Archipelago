@@ -76,6 +76,19 @@ class ShuffleLevels(Toggle):
     display_name = "Shuffle Levels"
     default = True
 
+class ChooseStartingLevel(Choice):
+    """Select which level you'll start with. No effect if Shuffle Levels is false."""
+    display_name = "Choose Starting Level"
+    default = 0
+    option_any = 0
+    option_1 = 1
+    option_2 = 2
+    option_3 = 3
+    option_4 = 4
+    option_5 = 5
+    option_6 = 6
+    option_7 = 7
+
 class ShuffleStartingCar(Toggle):
     """Choose whether to shuffle starting car between available cars from your starting level.
        If disabled, you'll always start with your starting level's default car.
@@ -181,8 +194,14 @@ class ShuffleCards(Toggle):
     """Randomize card locations. This option adds several possible locations for
        cards. There will still be 49 total cards with 7 in each level."""
 
-    default = True
+    default = False
     display_name = "Shuffle Cards"
+
+class BreakableSanity(Toggle):
+    """If true, add Vending Machines and Crates as locations."""
+
+    default = False
+    display_name = "BreakableSanity"
 
 class AddMissionLocks(Range):
     """Add car requirements to a percentage of missions"""
@@ -190,6 +209,7 @@ class AddMissionLocks(Range):
     display_name = "Mission Locks"
     range_start = 0
     range_end = 100
+    default = 0
 
 class AdjustMissionTimers(Range):
     """Increase mission timers by the chosen percentage.
@@ -198,6 +218,7 @@ class AdjustMissionTimers(Range):
     display_name = "Adjust Mission Timers"
     range_start = 0
     range_end = 100
+    default = 0
 
 class MinShopPrice(Range):
     """The minimum cost of any item in Gil's Shop. If this is greater than the max shop price, then the max will be used instead."""
@@ -316,6 +337,7 @@ class SimpsonsHitNRunOptions(PerGameCommonOptions):
     Lock_Levels: LockLevels
     Early_Level: EarlyLevel
     Shuffle_Levels: ShuffleLevels
+    Choose_Starting_Level: ChooseStartingLevel
     Starting_Car_Shuffle: ShuffleStartingCar
     Shuffle_Attack: ShuffleAttack
     Shuffle_Jump: ShuffleJump
@@ -328,6 +350,7 @@ class SimpsonsHitNRunOptions(PerGameCommonOptions):
     Shuffle_Forward: ShuffleForward
     Early_Forward: EarlyForward
     Shuffle_Cards: ShuffleCards
+    Breakable_Sanity: BreakableSanity
     Mission_Locks: AddMissionLocks
     Mission_Timers: AdjustMissionTimers
     Min_Shop_Price: MinShopPrice
@@ -351,7 +374,7 @@ class SimpsonsHitNRunOptions(PerGameCommonOptions):
 option_groups = [
     OptionGroup(
         "Shuffles",
-        [ShuffleLevels, ShuffleStartingCar, ShuffleAttack, ShuffleJump, StartingJumpLevel, ShuffleGagfinder, ShuffleBumpers, StartWithBumpers, ShuffleCheckeredFlags, ShuffleEBrakes, ShuffleForward, EarlyForward, ShuffleCards],
+        [ShuffleLevels, ChooseStartingLevel, ShuffleAttack, ShuffleJump, StartingJumpLevel, ShuffleGagfinder, ShuffleBumpers, StartWithBumpers, ShuffleCheckeredFlags, ShuffleEBrakes, ShuffleForward, EarlyForward, ShuffleCards, BreakableSanity],
     ),
     OptionGroup(
         "Goals",

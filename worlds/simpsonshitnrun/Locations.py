@@ -1238,7 +1238,8 @@ def create_regular_locations(world: SimpsonsHitNRunWorld):
             if re.match(rf"^\(LVL {level_num}\) (?:CRATE|VENDING MACHINE) - .+", name)
         ]
 
-        level_breakable_regions[i].add_locations(get_location_names_with_ids(lvl_breakable_locs), SimpsonsHitNRunLocation)
+        if world.options.Breakable_Sanity:
+            level_breakable_regions[i].add_locations(get_location_names_with_ids(lvl_breakable_locs), SimpsonsHitNRunLocation)
 
 
 def create_events(world: SimpsonsHitNRunWorld) -> None:
