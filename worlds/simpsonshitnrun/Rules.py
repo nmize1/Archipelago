@@ -899,7 +899,7 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
     set_rule_if_location_exists(world, "(LVL 5) CARD - Lion Statue", lambda state: state.has("Apu Progressive Jump", world.player))
     set_rule_if_location_exists(world, "(LVL 5) CARD - Above Street Near Hospital Parking Lot", lambda state: (state.has("Apu Progressive Jump", world.player) or \
                                                                                                                              state.has_any(get_cars_by_height("SUV", 0, False, False), world.player)))
-    set_rule_if_location_exists(world, "(LVL 5) CARD - Stadium Behind Duff Mascot", lambda state: state.has("Bart Progressive Jump", world.player) or \
+    set_rule_if_location_exists(world, "(LVL 5) CARD - Stadium on Platform Near Fountain", lambda state: state.has("Bart Progressive Jump", world.player) or \
                                                                                                                 state.has_any(["Garbage Truck", "Itchy and Scratchy Movie Truck"], world.player))
     set_rule_if_location_exists(world, "(LVL 5) CARD - Tree By Krusty Burger Downtown", lambda state: (state.has("Apu Progressive Jump", world.player) and \
                                                                                                                      state.has_any(get_cars_by_height("36 Stutz Bearcat", 1, False, False), world.player)) or \

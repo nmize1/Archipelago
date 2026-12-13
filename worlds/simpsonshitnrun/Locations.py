@@ -678,7 +678,7 @@ LOCATION_NAME_TO_ID = {
     "(LVL 5) CARD - Hospital Doors": 122962,
     "(LVL 5) CARD - Above Street Near Hospital Parking Lot": 122963,
     "(LVL 5) CARD - Town Hall (Stadium Side)": 122964,
-    "(LVL 5) CARD - Stadium Behind Duff Mascot": 122965,
+    "(LVL 5) CARD - Stadium on Platform Near Fountain": 122965,
     "(LVL 5) CARD - Stadium Ledge Bench": 122966,
     "(LVL 5) CARD - Tunnel Pillar Near Stadium": 122967,
     "(LVL 5) CARD - Tunnel Pillar Near Downtown": 122968,
