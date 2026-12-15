@@ -169,7 +169,7 @@ class ShuffleEBrakes(OptionSet):
        Valid options are Homer, Bart, Lisa, Marge, Apu, All, or None.
        """
 
-    default = frozenset({"All"})
+    default = frozenset({"None"})
     valid_keys = VALID_CHAR_KEYS
     display_name = "Shuffle E-Brake"
 

@@ -45,7 +45,7 @@ class SimpsonsHitNRunWorld(World):
     card_table: list[locations.Card]
     def __init__(self, multiworld: MultiWorld, player: int):
         super().__init__(multiworld, player)
-        self.apworld_version = "0.5.5"
+        self.apworld_version = "0.5.6"
         self.missionlockdict = {}
         self.card_table = []
         self.prog_cars = []
