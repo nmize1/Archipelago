@@ -671,10 +671,10 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
     set_rule_if_location_exists(world, "(LVL 2) CARD - Jebediah Statue", lambda state: state.has("Bart Progressive Jump", world.player))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Roof Across Monkey Building", lambda state: (state.has("Bart Progressive Jump", world.player) and \
                                                                                                                   state.has_any(get_cars_by_height("Audi TT", 1, False, False), world.player)) or \
-                                                                                                                  state.has("Bert Progressive Jump", world.player, 2))
+                                                                                                                  state.has("Bart Progressive Jump", world.player, 2))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Legitimate Businessman's Roof", lambda state: (state.has("Bart Progressive Jump", world.player) and \
                                                                                                                     state.has_any(get_cars_by_height("Audi TT", 1, False, False), world.player)) or \
-                                                                                                                    state.has("Bert Progressive Jump", world.player, 2))
+                                                                                                                    state.has("Bart Progressive Jump", world.player, 2))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Car Wash", lambda state: (state.has("Bart Progressive Jump", world.player) and \
                                                                                                state.has_any(large_cars, world.player) or \
                                                                                                state.has("Bart Progressive Jump", world.player, 2)))
@@ -734,10 +734,10 @@ def set_all_location_rules(world: SimpsonsHitNRunWorld) -> None:
     set_rule_if_location_exists(world, "(LVL 2) CARD - Lexicon Bookstore Roof", lambda state: state.has("Bart Progressive Jump", world.player))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Legitimate Businessman's Roof 2", lambda state: (state.has("Bart Progressive Jump", world.player) and \
                                                                                                                      state.has_any(get_cars_by_height("Audi TT", 1, False, False), world.player)) or \
-                                                                                                                     state.has("Bert Progressive Jump", world.player, 2))
+                                                                                                                     state.has("Bart Progressive Jump", world.player, 2))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Glen's Grocery Roof", lambda state: (state.has("Bart Progressive Jump", world.player) and \
                                                                                                          state.has_any(get_cars_by_height("Audi TT", 1, False, False), world.player)) or \
-                                                                                                         state.has("Bert Progressive Jump", world.player, 2))
+                                                                                                         state.has("Bart Progressive Jump", world.player, 2))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Street Near Construction", lambda state: state.has("Bart Progressive Jump", world.player))
     set_rule_if_location_exists(world, "(LVL 2) CARD - Hospital Sign", lambda state: (state.has("Bart Progressive Jump", world.player) and \
                                                                                                     state.has_any(get_cars_by_height("Audi TT", 1, False, False), world.player)) or \
